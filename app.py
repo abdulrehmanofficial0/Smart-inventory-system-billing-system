@@ -5,9 +5,9 @@ from datetime import datetime
 import json
 import os
 
-# -------------------------
-# JSON FUNCTIONS
-# -------------------------
+
+#_____________________________________________________ JSON FUNCTIONS
+
 def load_data(file):
     if os.path.exists(file):
         with open(file, "r") as f:
@@ -18,9 +18,9 @@ def save_data(data, file):
     with open(file, "w") as f:
         json.dump(data, f, indent=4, default=str)
 
-# -------------------------
-# INIT SESSION STATE
-# -------------------------
+
+#_____________________________________________________  INIT SESSION STATE
+
 if "user" not in st.session_state:
     st.session_state.user = None
 
@@ -43,9 +43,9 @@ if "bills" not in st.session_state:
 if "cart" not in st.session_state:
     st.session_state.cart = []
 
-# -------------------------
+
 # LOGIN
-# -------------------------
+
 def login():
     st.title("🔐 Login")
 
@@ -61,9 +61,9 @@ def login():
                 return
         st.error("Invalid credentials")
 
-# -------------------------
+
 # SIGNUP
-# -------------------------
+
 def signup():
     st.title("🧾 Signup")
 
@@ -82,9 +82,9 @@ def signup():
 
         st.success("Account created")
 
-# -------------------------
+
 # ADMIN DASHBOARD
-# -------------------------
+
 def admin():
     st.title("👨‍💼 ADMIN DASHBOARD")
 
@@ -194,9 +194,9 @@ def admin():
         st.session_state.user = None
         st.rerun()
 
-# -------------------------
+
 # USER DASHBOARD
-# -------------------------
+
 def user():
     st.title("🛍 USER DASHBOARD")
 
@@ -280,9 +280,9 @@ def user():
         st.session_state.user = None
         st.rerun()
 
-# -------------------------
+
 # MAIN FLOW
-# -------------------------
+
 if st.session_state.user is None:
     option = st.sidebar.selectbox("Auth", ["Login", "Signup"])
 
