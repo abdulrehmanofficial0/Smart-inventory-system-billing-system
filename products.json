@@ -1,0 +1,38 @@
+[
+    {
+        "name": "Laptops",
+        "price": 85000.0,
+        "stock": 3,
+        "reorder": 2
+    },
+    {
+        "name": "Cameras",
+        "price": 45000.0,
+        "stock": 9,
+        "reorder": 2
+    },
+    {
+        "name": "Mobile",
+        "price": 45000.0,
+        "stock": 48,
+        "reorder": 10
+    },
+    {
+        "name": "Fans",
+        "price": 13000.0,
+        "stock": 50,
+        "reorder": 10
+    },
+    {
+        "name": "Mobile charger",
+        "price": 450.0,
+        "stock": 99,
+        "reorder": 10
+    },
+    {
+        "name": "tabs",
+        "price": 50000.0,
+        "stock": 20,
+        "reorder": 5
+    }
+]
